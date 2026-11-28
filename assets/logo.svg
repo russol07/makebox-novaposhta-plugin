@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="MakeBox for Nova Poshta">
+  <title>MakeBox for Nova Poshta</title>
+  <!-- MakeBox family: dark hexagon, a white parcel, an orange delivery arrow. No marks of the service. -->
+  <path d="M200 26 L352 112 V288 L200 374 L48 288 V112 Z" fill="#262626" stroke="#262626" stroke-width="28" stroke-linejoin="round"/>
+  <path fill="#ffffff" fill-rule="evenodd" d="M104 150 L196 112 L288 150 V258 L196 296 L104 258 Z M180 128 L132 148 L216 182 L262 162 Z M196 200 V272 L210 266 V194 Z"/>
+  <path fill="#f07a2c" d="M236 246 H292 V220 L340 262 L292 304 V278 H236 Z"/>
+</svg>

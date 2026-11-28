@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makebox-novaposhta": {
+      "type": "http",
+      "url": "https://ua.makebox.ai/mcp/novaposhta"
+    }
+  }
+}

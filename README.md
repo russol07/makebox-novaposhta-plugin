@@ -2,6 +2,27 @@
 
 Work with your own Nova Poshta business cabinet from Claude: find towns, branches and parcel lockers, quote price and delivery date, create, edit and delete waybills, track parcels, print waybills and stickers, build registers, and order returns, redirection and data changes. You approve every change.
 
+Also searched as: Нова Пошта, Новая Почта, Nova Post, НП, ТТН, експрес-накладна, поштомат.
+
+## Who it is for
+For Ukrainian online sellers and small shops that ship with Nova Poshta from a business cabinet (Prom.ua, Horoshop, Rozetka, Instagram or their own site).
+
+## What you can ask
+Ask in English, Ukrainian or Russian; the assistant answers in your language.
+
+- "Create a Nova Poshta waybill to the nearest parcel locker in Lviv with 640 UAH cash on delivery."  
+  «Створи ТТН на найближчий поштомат у Львові з накладеним платежем 640 грн.»
+- "How much is a 2 kg parcel from Kyiv to Odesa: branch, parcel locker or door?"  
+  «Скільки коштує посилка 2 кг з Києва в Одесу: відділення, поштомат чи адреса?»
+- "Track every parcel I sent this week and show the ones waiting at a branch."  
+  «Відстеж усі посилки за тиждень і покажи ті, що чекають у відділенні.»
+- "Print 100x100 stickers for today's waybills and put them in one register."  
+  «Надрукуй наліпки 100x100 на сьогоднішні ТТН і збери їх у реєстр.»
+- "Order a return for waybill 20450000000014."  
+  «Оформи повернення для ТТН 20450000000014.»
+- "Open the Nova Poshta workspace."  
+  «Відкрий панель Нової Пошти.»
+
 ## Install
 In Claude Code:
 
